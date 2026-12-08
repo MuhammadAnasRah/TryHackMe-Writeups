@@ -301,5 +301,4 @@ b9bbcb33e11b80be759c4e844862482d
 
 ---
 
-*Part of an ongoing series of TryHackMe room writeups documenting my cybersecurity learning path.*
 
