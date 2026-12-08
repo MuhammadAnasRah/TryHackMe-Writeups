@@ -216,11 +216,7 @@ THM{wh0_d035nt_l0ve5_b0l7_r1gh7?}
 ## References
 
 - [TryHackMe — Bolt](https://tryhackme.com/room/bolt)
-- [CVE-2025-34086](https://nvd.nist.gov/vuln/detail/CVE-2025-34086)
 - [Bolt CMS 3.7.0 — Authenticated Remote Code Execution (Packet Storm)](https://packetstormsecurity.com/files/158243/Bolt-CMS-3.7.0-Authenticated-Remote-Code-Execution.html)
 - [Rapid7 — exploit/unix/webapp/bolt_authenticated_rce module details](https://www.rapid7.com/db/modules/exploit/unix/webapp/bolt_authenticated_rce)
 
----
-
-*Part of an ongoing series of TryHackMe room writeups documenting my cybersecurity learning path.*
 
